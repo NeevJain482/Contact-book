@@ -4,30 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact Book</title>
+    <link rel="stylesheet" href="./style.css">
   </head>
   <body>
-    <div>
-      <table>
+    <div id="book">
+      <table id="list">
         <tr>
           <th>S.No.</th>
           <th>Name</th>
           <th>Contact Number</th>
-          <th><button>+</button></th>
-        </tr>
-        <tr>
-            <td>1</td>
-            <td>Neev</td>
-            <td>8233465330</td>
-            <td><button>Del</button></td>
+          <th></th>
         </tr>
       </table>
     </div>
-    <div>
+    <div id="form">
         <h2>Add to contact</h2>
         <label for="name">Name</label><br>
         <input id="name" type="text"><br>
         <label for="number">Contact Number</label><br>
         <input id="number" type="text"><br>
+        <button onclick="addToContact()">Add</button>
     </div>
+    <script src="./script.js"></script>
   </body>
 </html>
