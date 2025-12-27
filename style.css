@@ -1,19 +1,51 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body{
-    position: relative;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+body {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+tr > td:last-child{
+    padding: 0;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+#form {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.delete-btn{
+    border: none;
+    height: 40px;
+    width: 100px;
+    background-color: none;
+    font-size: 16px;
 }
 
 #form{
-    position: absolute;
-    top: 0;
-    left: 0;
+  margin: 3px;
+  border: 1px solid black;
+  padding: 10px;
 }

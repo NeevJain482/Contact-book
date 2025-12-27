@@ -22,8 +22,7 @@ function render() {
   let tableStr = `<tr>
           <th>S.No.</th>
           <th>Name</th>
-          <th>Contact Number</th>
-          <th></th>
+          <th colspan="2">Contact Number</th>
         </tr>`;
   for (let i = 0; i < contact.length; i++) {
     tableStr += `
@@ -31,11 +30,13 @@ function render() {
             <td>${i + 1}</td>
             <td>${contact[i].name}</td>
             <td>${contact[i].number}</td>
-            <td><button onclick="deleteContact('${
+            <td><button class="delete-btn" onclick="deleteContact('${
               contact[i].name
-            }')">Del</button></td>
+            }')">Delete</button></td>
         </tr>
         `;
   }
   list.innerHTML = tableStr;
 }
+
+render();
